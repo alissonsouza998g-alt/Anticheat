@@ -1,0 +1,6 @@
+COMO GERAR O APK (sem Android Studio)
+1. Crie conta gratis em github.com
+2. Novo repositorio (New repository) > envie TODOS os arquivos desta pasta (incluindo a pasta .github)
+3. Aba Actions > "Gerar APK" > Run workflow
+4. Quando ficar verde (uns 5 min), abra a execucao > Artifacts > AntiCheatFF-APK
+5. Extraia o zip, instale app-debug.apk no celular (permita "instalar apps desconhecidos")
